@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page Not Found - Stackly Digital Marketing">
+    <title>404 - Page Not Found | Stackly Digital Marketing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+    <style>
+        /* Simple reset for 404 page */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0A0A2A 0%, #12123B 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .error-page-card {
+            background: linear-gradient(145deg, rgba(18, 18, 59, 0.95), rgba(10, 10, 42, 0.95));
+            border-radius: 30px;
+            padding: 60px 50px;
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            border: 2px solid rgba(255, 215, 0, 0.2);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+            margin: 20px;
+        }
+        
+        .error-page-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: bounce 2s ease-in-out infinite;
+        }
+        
+        .error-page-icon i {
+            background: linear-gradient(135deg, #FFD700, #7B2CBF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 10px 20px rgba(255, 215, 0, 0.3));
+        }
+        
+        .error-page-code {
+            font-size: 7rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #FFD700, #7B2CBF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+            margin-bottom: 15px;
+        }
+        
+        .error-page-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #FFFFFF;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .error-page-message {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: #C5C5E0;
+            max-width: 450px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 16px 36px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.4s ease;
+            border: none;
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #FFD700 0%, #7B2CBF 100%);
+            color: #0A0A2A;
+            box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4);
+        }
+        
+        .btn:hover {
+            background: linear-gradient(135deg, #7B2CBF 0%, #FFD700 100%);
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 12px 35px rgba(255, 215, 0, 0.6);
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        @media (max-width: 768px) {
+            .error-page-card {
+                padding: 40px 30px;
+            }
+            .error-page-code {
+                font-size: 5rem;
+            }
+            .error-page-title {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .error-page-card {
+                padding: 30px 20px;
+            }
+            .error-page-code {
+                font-size: 4rem;
+            }
+            .error-page-title {
+                font-size: 1.8rem;
+            }
+            .error-page-message {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Clean 404 Page - No Header, Just Content -->
+    <div class="error-page-card">
+        <div class="error-page-icon">
+            <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <div class="error-page-code">404</div>
+        <h1 class="error-page-title">Page Not Found</h1>
+        <p class="error-page-message">The page you are looking for doesn't exist or has been moved.</p>
+        <a href="index.html" class="btn">Return to Homepage</a>
+    </div>
+</body>
+</html>
